@@ -16,7 +16,7 @@ Each one of us will be responsible for one board at the early stage of the proje
  
 # Project Members
 Fanghao Han \
-[Jiabin Lin](https://github.com/JiabinLin12/IoT_Smart_Light_Server) \
+[Jiabin Lin : Server 2](https://github.com/JiabinLin12/IoT_Smart_Light_Server) \
 Sona Subair 
 
 # Schedule Page
