@@ -15,9 +15,9 @@ Client acts as a central hub to collect indication information from the server, 
 
  
 # Project Members
-Fanghao Han \
-[Jiabin Lin : Server 2](https://github.com/JiabinLin12/IoT_Smart_Light_Server) \
-Sona Subair 
+Fanghao Han\
+Jiabin Lin\
+Sona Subair
 
 # Schedule Page
 [Schedule Page](https://github.com/JiabinLin12/IoT_Smart_Light_Server/wiki/Project-Schedule-Wiki-Page)
