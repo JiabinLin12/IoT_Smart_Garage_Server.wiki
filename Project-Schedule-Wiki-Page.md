@@ -16,10 +16,10 @@ Update this section for your project
 
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Week 1     | :x:   | Jiabin Lin             | [ADC code](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
-| Week 1     | :x:   | Jiabin Lin             | [Sensor 1 Integration](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
-| Week 1     | :x:  | Jiabin Lin             | [Sensor 2 Integration](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
-| Week 2     | :x:  | Jiabin Lin             | [BLE Server 2 Start code](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
+| Week 1     | :heavy_check_mark:   | Jiabin Lin             | [ADC code](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
+| Week 1     | :heavy_check_mark:   | Jiabin Lin             | [Sensor 1 Integration](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
+| Week 1     | :heavy_check_mark:  | Jiabin Lin             | [Sensor 2 Integration](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
+| Week 2     | :heavy_plus_sign:  | Jiabin Lin             | [BLE Server 2 Start code](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
 | Week 2     | :x:  | Jiabin Lin             | [BLE Binding](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
 | Week 3     | :x:  | Jiabin Lin             | [System State Machine code](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
 | Week 4     | :x:  | Jiabin Lin             | [Server 2 functional test](https://github.com/CU-ECEN-5823/f20-final-project/issues/1#issue-729081348) |
