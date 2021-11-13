@@ -17,8 +17,8 @@ Update this section for your project
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Week 1     | :heavy_check_mark:   | Jiabin Lin             | [ADC code](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/sml_adc.c#L51) |
-| Week 1     | :heavy_check_mark:   | Jiabin Lin             | [Sensor 1 Integration](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/sml_state_machine.c#L64) |
-| Week 1     | :heavy_check_mark:  | Jiabin Lin             | [Sensor 2 Integration](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/irq.c#L67) |
+| Week 1     | :heavy_check_mark:   | Jiabin Lin             | [ADC Integration](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/sml_state_machine.c#L64) |
+| Week 1     | :heavy_check_mark:  | Jiabin Lin             | [Light Sensor Integration](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/irq.c#L67) |
 | Week 2     | :heavy_check_mark:  | Jiabin Lin             | [BLE Server Starter Code](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/master/src/ble.c) |
 | Week 2     | :heavy_check_mark: | Jiabin Lin             | [BLE Bonding](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/ble.c#L198) |
 | Week 3     | :heavy_check_mark: | Jiabin Lin             | [Smart Light State Machine code](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/sml_state_machine.c#L8) |
