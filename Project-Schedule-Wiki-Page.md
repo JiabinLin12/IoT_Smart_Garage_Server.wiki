@@ -29,5 +29,5 @@ Update this section for your project
 | Week 2     | :x: | Sona Subair            | [Client Temperature Sensor]() |
 | Week 3     | :heavy_check_mark: | Jiabin Lin             | [Smart Light State Machine code](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/a0c884dd922331c226497ebe8ae8951b6df2c298/src/sml_state_machine.c#L8) |
 | Week 3     | :x: | Sona Subair            | [ClientAir quality Sensor]() |
-| Week 3     | :heavy_plus_sign: | Sona Subair            | [Client code complete]() |
+| Week 3     | :heavy_check_mark: | Sona Subair & Jiabin Lin            | [Client code complete]() |
 | Week 4     | :heavy_check_mark:  | Jiabin Lin             | [Smart Light functional test](https://github.com/JiabinLin12/IoT_Smart_Garage/blob/master/main.c) |
